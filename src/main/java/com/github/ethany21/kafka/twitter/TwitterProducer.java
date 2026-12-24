@@ -27,10 +27,10 @@ public class TwitterProducer {
 
     //https://developer.twitter.com/en/apps 의 keys and tokesd에서 serial key를 복사 붙여넣기 하면 된다
     //kafka 실행 시에만 복사, 붙혀넣고 github에 push하기 전에는 일단 지우고 나서 업로드를 하도록 하자. 민감한 정보인데 pulic에 공개되면 안되니까
-    private String consumerKey = "hsI3Wui11IwgCf5lF6wV3H232";
-    private String consumerSecret = "DJUGcKjFRf9ywB53NZQJ9Wyw0M6fQ3Xl6trkuY6UPFwjxCjD2N";
-    private String token = "2975163290-kkMW59NLWMnHxfZ2JiYo7hRUdi9gG3jSK1UmqIm";
-    private String secret = "lUYgarmvbeDUtblRR2xqmmIEmQKb3hj9XhKFyX30q5VMp";
+    private String consumerKey = "";
+    private String consumerSecret = "";
+    private String token = "";
+    private String secret = "";
 
     public TwitterProducer(){}
 
